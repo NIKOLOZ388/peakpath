@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PeakPath.tv | Video Picker</title>
+    <!-- This line connects your HTML to your design styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="peak-path-main-container">
+        <h1 class="logo-title">PEAKPATH.TV</h1>
+        
+        <div class="filter-controls">
+            <label for="season-select">Choose Season:</label>
+            <select id="season-select" onchange="switchSeason()">
+                <option value="winter-peaks">Winter Peaks (Skiing/others)</option>
+                <option value="summer-paths">Summer Paths (Bicycles/others)</option>
+            </select>
+        </div>
+
+        <div id="episode-list" class="episode-grid">
+            <!-- Your interactive JavaScript will inject cards here -->
+        </div>
+    </div>
+
+    <!-- This line connects your HTML to your functional backend logic -->
+    <script src="script.js"></script>
+</body>
+</html>

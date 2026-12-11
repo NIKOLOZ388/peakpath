@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b0b0b;
+}
+
+.peak-path-main-container {
+  background-image: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(220, 100, 0, 0.2));
+  background-attachment: fixed;
+  background-position: center center;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.logo-title {
+  color: #fff;
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  font-size: 3.5rem;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.filter-controls {
+  margin: 20px 0 40px 0;
+  color: #fff;
+  font-family: sans-serif;
+  font-size: 1.1rem;
+}
+
+.filter-controls select {
+  padding: 10px 20px;
+  background: #111;
+  color: #fff;
+  border: 2px solid #ff7800;
+  border-radius: 4px;
+  font-weight: bold;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.episode-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 1100px;
+}
+
+.episode-card {
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 8px;
+  color: #fff;
+  font-family: sans-serif;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.episode-card:hover {
+  border-color: #ff7800;
+  transform: translateY(-4px);
+}
+
+.ep-tag {
+  color: #ff7800;
+  font-weight: bold;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.episode-card h3 {
+  margin: 5px 0 15px 0;
+  font-size: 1.3rem;
+}
+
+.ep-duration {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.watch-btn {
+  background: #ff7800;
+  border: none;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  width: 100%;
+  transition: background 0.2s;
+}
+
+.watch-btn:hover {
+  background: #e06600;
+}
